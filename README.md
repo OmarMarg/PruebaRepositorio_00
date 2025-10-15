@@ -1,7 +1,7 @@
 # PruebaRepositorio_00
 ## Primer Repositorio de prueba
 
-Repositorio de prueba para *conectar* Github.
+Repositorio de prueba para **conectar** Github.
 
 1. `git status`
 2. `git add`
